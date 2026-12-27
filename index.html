@@ -56,7 +56,16 @@
         .toast-active { animation: slideUpFade 2.8s ease forwards; }
         .stat-card-yellow { border-bottom: 4px solid #FFC107; }
         .stat-card-black { border-bottom: 4px solid #111111; }
-    </style>
+    </style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  const SUPABASE_URL = "https://upbprqnfpmogorthyhth.supabase.co";
+  const SUPABASE_KEY = "  sb_publishable_S5Xp1egZRkm0UmPQ_v_CCQ_Lzj8O8Zj";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+</script>
 </head>
 <body class="antialiased selection:bg-brand-yellow selection:text-black">
 
